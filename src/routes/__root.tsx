@@ -84,7 +84,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       {
         name: "google-site-verification",
-        content: "R10lysfrKwbwThQy0rBnTtuWEu9n_2kGw8f-7M1fKeQ",
+        content: "Wu7fEXkMHgAVSwrX09WXxvLkaqiIwfzLgY4ut4IrgJc",
       },
       { name: "msvalidate.01", content: "03FB6AA87030D8EDB6888699B6F110F5" },
       {
