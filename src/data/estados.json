@@ -1,0 +1,164 @@
+[
+ {
+  "sigla": "AC",
+  "nome": "Acre",
+  "slug": "acre",
+  "regiao": "Norte"
+ },
+ {
+  "sigla": "AL",
+  "nome": "Alagoas",
+  "slug": "alagoas",
+  "regiao": "Nordeste"
+ },
+ {
+  "sigla": "AP",
+  "nome": "Amapá",
+  "slug": "amapa",
+  "regiao": "Norte"
+ },
+ {
+  "sigla": "AM",
+  "nome": "Amazonas",
+  "slug": "amazonas",
+  "regiao": "Norte"
+ },
+ {
+  "sigla": "BA",
+  "nome": "Bahia",
+  "slug": "bahia",
+  "regiao": "Nordeste"
+ },
+ {
+  "sigla": "CE",
+  "nome": "Ceará",
+  "slug": "ceara",
+  "regiao": "Nordeste"
+ },
+ {
+  "sigla": "DF",
+  "nome": "Distrito Federal",
+  "slug": "distrito-federal",
+  "regiao": "Centro-Oeste"
+ },
+ {
+  "sigla": "ES",
+  "nome": "Espírito Santo",
+  "slug": "espirito-santo",
+  "regiao": "Sudeste"
+ },
+ {
+  "sigla": "GO",
+  "nome": "Goiás",
+  "slug": "goias",
+  "regiao": "Centro-Oeste"
+ },
+ {
+  "sigla": "MA",
+  "nome": "Maranhão",
+  "slug": "maranhao",
+  "regiao": "Nordeste"
+ },
+ {
+  "sigla": "MT",
+  "nome": "Mato Grosso",
+  "slug": "mato-grosso",
+  "regiao": "Centro-Oeste"
+ },
+ {
+  "sigla": "MS",
+  "nome": "Mato Grosso do Sul",
+  "slug": "mato-grosso-do-sul",
+  "regiao": "Centro-Oeste"
+ },
+ {
+  "sigla": "MG",
+  "nome": "Minas Gerais",
+  "slug": "minas-gerais",
+  "regiao": "Sudeste"
+ },
+ {
+  "sigla": "PR",
+  "nome": "Paraná",
+  "slug": "parana",
+  "regiao": "Sul"
+ },
+ {
+  "sigla": "PB",
+  "nome": "Paraíba",
+  "slug": "paraiba",
+  "regiao": "Nordeste"
+ },
+ {
+  "sigla": "PA",
+  "nome": "Pará",
+  "slug": "para",
+  "regiao": "Norte"
+ },
+ {
+  "sigla": "PE",
+  "nome": "Pernambuco",
+  "slug": "pernambuco",
+  "regiao": "Nordeste"
+ },
+ {
+  "sigla": "PI",
+  "nome": "Piauí",
+  "slug": "piaui",
+  "regiao": "Nordeste"
+ },
+ {
+  "sigla": "RN",
+  "nome": "Rio Grande do Norte",
+  "slug": "rio-grande-do-norte",
+  "regiao": "Nordeste"
+ },
+ {
+  "sigla": "RS",
+  "nome": "Rio Grande do Sul",
+  "slug": "rio-grande-do-sul",
+  "regiao": "Sul"
+ },
+ {
+  "sigla": "RJ",
+  "nome": "Rio de Janeiro",
+  "slug": "rio-de-janeiro",
+  "regiao": "Sudeste"
+ },
+ {
+  "sigla": "RO",
+  "nome": "Rondônia",
+  "slug": "rondonia",
+  "regiao": "Norte"
+ },
+ {
+  "sigla": "RR",
+  "nome": "Roraima",
+  "slug": "roraima",
+  "regiao": "Norte"
+ },
+ {
+  "sigla": "SC",
+  "nome": "Santa Catarina",
+  "slug": "santa-catarina",
+  "regiao": "Sul"
+ },
+ {
+  "sigla": "SE",
+  "nome": "Sergipe",
+  "slug": "sergipe",
+  "regiao": "Nordeste"
+ },
+ {
+  "sigla": "SP",
+  "nome": "São Paulo",
+  "slug": "sao-paulo",
+  "regiao": "Sudeste"
+ },
+ {
+  "sigla": "TO",
+  "nome": "Tocantins",
+  "slug": "tocantins",
+  "regiao": "Norte"
+ }
+]
